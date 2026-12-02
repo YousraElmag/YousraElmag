@@ -19,6 +19,7 @@ I'm a full stack web developer with a background in **archaeology**. Archaeology
 - 🎓 Trained as a developer at [HackYourFuture](https://www.hackyourfuture.net/)
 - 💻 I build full stack apps with **React, Next.js, TypeScript, Node.js, Express, MongoDB and PostgreSQL**
 - 🌱 Currently learning: **cybersecurity** — networking, cryptography, secure coding and tools like Nmap and Wireshark
+- 🥐 Newest project: [Sweet Huis](https://sweet-huis.netlify.app), a full stack web shop with Stripe checkout
 - 🤝 Open to junior developer roles and collaborations
 
 ## Tech stack
@@ -55,74 +56,59 @@ I'm a full stack web developer with a background in **archaeology**. Archaeology
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 ![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white)
 
-## Featured projects
+## Featured project: Sweet Huis 🥐
+
+<a href="https://sweet-huis.netlify.app"><img src="https://raw.githubusercontent.com/YousraElmag/sweet-huis-caffe/main/docs/screenshots/cover.jpg" alt="Sweet Huis web shop screenshot"/></a>
+
+**Sweet Huis** is my newest and biggest project: a full stack web shop for a café that sells cinnamon rolls and cookies.
+
+**What it does**
+- 🛍️ **Shop** with a category filter
+- 🛒 **Cart** and secure **checkout with Stripe**
+- 🔐 **Admin area** (JWT auth) to manage orders, products and messages
+
+**Built with**<br/>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+
+Client on Netlify, API on Render.
+
+👉 **[Live demo](https://sweet-huis.netlify.app)** · **[Source code](https://github.com/YousraElmag/sweet-huis-caffe)**
+
+## More projects
 
 <table>
-   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://sweet-huis.netlify.app"><img src="https://raw.githubusercontent.com/YousraElmag/sweet-huis-caffe/main/docs/screenshots/cover.jpg" alt="Sweet Huis web shop screenshot"/></a>
-      <h3>Sweet Huis 🥐 <sub>· newest project</sub></h3>
-      <p>Full stack web shop for a café that sells cinnamon rolls and cookies: shop with category filter, cart, Stripe checkout and an admin area for orders, products and messages. React, TypeScript, Tailwind, Express, MongoDB, Zod and JWT auth. Client on Netlify, API on Render.</p>
-      <a href="https://sweet-huis.netlify.app">Live demo</a> · <a href="https://github.com/YousraElmag/sweet-huis-caffe">Source code</a>
-    </td>
-  </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://yousra-bank.vercel.app"><img src="assets/projects/yousra-bank.jpg" alt="Yousra Bank screenshot"/></a>
       <h3>Yousra Bank</h3>
       <p>Full stack banking app: register, check your balance and history, send and request money. Next.js, TypeScript, Express, PostgreSQL with Prisma, Supabase auth, tested with Jest.</p>
       <a href="https://yousra-bank.vercel.app">Live demo</a> · <a href="https://github.com/YousraElmag/YousraBank">Source code</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://frinds-1imb.onrender.com/"><img src="assets/projects/friends-chat.jpg" alt="Friends chat app screenshot"/></a>
+    <td width="33%" valign="top">
+      <a href="https://friends-snowy.vercel.app/"><img src="assets/projects/friends-chat.jpg" alt="Friends chat app screenshot"/></a>
       <h3>Friends</h3>
       <p>Full stack chat app built with React, Express and MongoDB. Users sign up and log in with JWT authentication, search for friends and send messages with emojis.</p>
       <a href="https://friends-snowy.vercel.app/">Live demo</a> · <a href="https://github.com/YousraElmag/-friends-">Source code</a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://bookcafe2.netlify.app/"><img src="assets/projects/book-cafe.jpg" alt="Book Cafe screenshot"/></a>
       <h3>Book Cafe</h3>
       <p>Full stack book platform: search books, browse categories and save your favorites. Client on Netlify, API on Render.</p>
       <a href="https://bookcafe2.netlify.app/">Live demo</a> · <a href="https://github.com/YousraElmag/BookCafe">Source code</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://sweet-crunch-recipe-app.netlify.app/"><img src="assets/projects/sweet-crunch.jpg" alt="Sweet Crunch screenshot"/></a>
-      <h3>Sweet Crunch</h3>
-      <p>Recipe app to search recipes, get meal ideas and save your favorites.</p>
-      <a href="https://sweet-crunch-recipe-app.netlify.app/">Live demo</a> · <a href="https://github.com/YousraElmag/Sweet-Crunch-recipe-app">Source code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://yousrweather.netlify.app/"><img src="assets/projects/weather-app.jpg" alt="What Is The Weather screenshot"/></a>
-      <h3>What Is The Weather</h3>
-      <p>Weather app for any city: current weather, tomorrow's forecast and practical tips. Uses the OpenWeatherMap API.</p>
-      <a href="https://yousrweather.netlify.app/">Live demo</a> · <a href="https://github.com/YousraElmag/WHAT_IS_THE-WEATHER">Source code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://coffee-break-app.netlify.app/"><img src="assets/projects/coffee-break-quiz.jpg" alt="Coffee Break Quiz screenshot"/></a>
-      <h3>Coffee Break Quiz</h3>
-      <p>Interactive browser quiz about coffee with score tracking.</p>
-      <a href="https://coffee-break-app.netlify.app/">Live demo</a> · <a href="https://github.com/YousraElmag/hyf-c48-w2-browsers-quiz-app-coffee-break">Source code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://da-salvatore.netlify.app/"><img src="assets/projects/da-salvatore.jpg" alt="Da Salvatore screenshot"/></a>
-      <h3>Da Salvatore</h3>
-      <p>Website for an Italian pizza restaurant with menu, specials, events and location.</p>
-      <a href="https://da-salvatore.netlify.app/">Live demo</a> · <a href="https://github.com/YousraElmag/DA-SALVATORE">Source code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://ymym-cupcake.netlify.app/"><img src="assets/projects/ymym-cupcake.jpg" alt="YMYM Cupcake screenshot"/></a>
-      <h3>YMYM Cupcake</h3>
-      <p>Website for a cupcake and dessert shop with product categories and contact page.</p>
-      <a href="https://ymym-cupcake.netlify.app/">Live demo</a> · <a href="https://github.com/YousraElmag/YMYM-cupcake">Source code</a>
-    </td>
   </tr>
 </table>
+
+**Smaller projects**
+- **Sweet Crunch**: recipe app to search recipes, get meal ideas and save your favorites. [Live demo](https://sweet-crunch-recipe-app.netlify.app/) · [Source code](https://github.com/YousraElmag/Sweet-Crunch-recipe-app)
+- **What Is The Weather**: weather app for any city, with tomorrow's forecast and practical tips (OpenWeatherMap API). [Live demo](https://yousrweather.netlify.app/) · [Source code](https://github.com/YousraElmag/WHAT_IS_THE-WEATHER)
 
 ## Let's connect
 
