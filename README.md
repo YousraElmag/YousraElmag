@@ -58,6 +58,14 @@ I'm a full stack web developer with a background in **archaeology**. Archaeology
 ## Featured projects
 
 <table>
+   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://sweet-huis.netlify.app"><img src="https://raw.githubusercontent.com/YousraElmag/sweet-huis-caffe/main/docs/screenshots/cover.jpg" alt="Sweet Huis web shop screenshot"/></a>
+      <h3>Sweet Huis 🥐 <sub>· newest project</sub></h3>
+      <p>Full stack web shop for a café that sells cinnamon rolls and cookies: shop with category filter, cart, Stripe checkout and an admin area for orders, products and messages. React, TypeScript, Tailwind, Express, MongoDB, Zod and JWT auth. Client on Netlify, API on Render.</p>
+      <a href="https://sweet-huis.netlify.app">Live demo</a> · <a href="https://github.com/YousraElmag/sweet-huis-caffe">Source code</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://yousra-bank.vercel.app"><img src="assets/projects/yousra-bank.jpg" alt="Yousra Bank screenshot"/></a>
