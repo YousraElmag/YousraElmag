@@ -58,7 +58,7 @@ I'm a full stack web developer with a background in **archaeology**. Archaeology
 
 ## Featured project: Sweet Huis 🥐
 
-<a href="https://sweet-huis.netlify.app"><img src="https://raw.githubusercontent.com/YousraElmag/sweet-huis-caffe/main/docs/screenshots/cover.jpg" alt="Sweet Huis web shop screenshot"/></a>
+<a href="https://sweet-huis.netlify.app"><img src="assets/projects/sweet-huis.jpg" alt="Sweet Huis web shop screenshot"/></a>
 
 **Sweet Huis** is my newest and biggest project: a full stack web shop for a café that sells cinnamon rolls and cookies.
 
